@@ -1,0 +1,44 @@
+cff-version: 1.1.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: Pitz
+  given-names: Kathleen
+- family-names: Thompson
+  given-names: Luke
+- family-names: Gold
+  given-names: Zachary
+- family-names: Jeffery
+  given-names: Nicholas
+- family-names: McAllister
+  given-names: Sean
+- family-names: Meyer
+  given-names: Raissa
+- family-names: Patin
+  given-names: Nastassia
+- family-names: Pavloudi
+  given-names: Christina
+- family-names: Brown
+  given-names: Shannon
+- family-names: Coclet
+  given-names: Clement
+- family-names: Harding
+  given-names: Sammy
+- family-names: Setta
+  given-names: Samantha
+- family-names: Weinrich
+  given-names: Johannes
+- family-names: Zalmanek
+  given-names: Brynn
+- family-names: Buttigieg
+  given-names: Pier Luigi
+- family-names: Davies
+  given-names: Neil
+- family-names: ven de Kamp
+  given-names: Jodie
+- family-names: Meyer
+  given-names: Christopher
+- family-names: Silliman
+  given-names: Katherine
+title:BeBOP-OBON/0_protocol_collection_template: Release for publication
+version: v1.0.0
+date-released: 2026-12-17
